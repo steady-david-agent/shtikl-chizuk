@@ -35,6 +35,104 @@ const lessons=[
 {"category": "מדות טובות", "title": "כמה חביבין מצות על ישראל · פארוואס דארפן מענטשן גוטע ווערטער", "speaker": "הרב יעקב יוסף בוקסבוים", "description": "א שמועס וועגן דעם מענטשנס צורך אין גוטע ווערטער און אנערקענונג.", "start": 0, "end": 683, "audio": "https://www.shiurbank.org/feeds/audio/e1c1b8e3-9b8a-5b77-bbcd-a850e8d55a07.mp3", "source": "https://www.shiurbank.org/shiur/e1c1b8e3-9b8a-5b77-bbcd-a850e8d55a07", "whole": true}
 ];
 const descriptions=['הכרת הטוב צווישן מאן און ווייב.','דער דרך פון חינוך לויט דעם טבע פונעם קינד.','בטחון און דער ליכט פון חנוכה.','חיזוק מיט די ווערטער כי אתה עמדי.','שמירת עיניים: א שיעור איבער היטן די אויגן.','די ליכט פון חנוכה און חינוך הילדים.','אמונה אז דער אייבערשטער גיט דעם כח.','חיזוק מיט קליינע פעולות קעגן יאוש.'];lessons.forEach((l,i)=>{if(!l.description)l.description=descriptions[i]||''});
+// Weekly originals, 6 December 2026; preserve existing entry identities.
+lessons.unshift(...[
+  {
+    "category": "חיזוק",
+    "title": "פלאותדיגע חיזוק פון אור החיים הקדוש אין חתם סופר",
+    "speaker": "הרב שלום אהרן עהרענפעלד",
+    "description": "חיזוק פון אור החיים הקדוש און חתם סופר.",
+    "start": 0,
+    "end": 643,
+    "duration": 643,
+    "audio": "https://www.shiurbank.org/feeds/audio/4d8fad88-0032-498e-8c60-a0dcb37cf089.mp3",
+    "source": "https://www.shiurbank.org/shiur/4d8fad88-0032-498e-8c60-a0dcb37cf089?v=16",
+    "whole": true
+  },
+  {
+    "category": "אמונה ובטחון",
+    "title": "קלאהרע אמונה אבער ברוגז אויף די באשעפער",
+    "speaker": "הרב שלום אהרן עהרענפעלד",
+    "description": "א שמועס איבער אמונה און געפילן צום באשעפער.",
+    "start": 0,
+    "end": 747,
+    "duration": 747,
+    "audio": "https://www.shiurbank.org/feeds/audio/37dbeb7d-f782-488e-9f25-7416b3b830b4.mp3",
+    "source": "https://www.shiurbank.org/shiur/37dbeb7d-f782-488e-9f25-7416b3b830b4?v=16",
+    "whole": true
+  },
+  {
+    "category": "תפלה",
+    "title": "גישה מחודש לתפילה",
+    "speaker": "הרב שלום אהרן עהרענפעלד",
+    "description": "א שמועס איבער תפילה.",
+    "start": 0,
+    "end": 778,
+    "duration": 778,
+    "audio": "https://www.shiurbank.org/feeds/audio/d5435dd2-c67a-4dac-854a-46715a467095.mp3",
+    "source": "https://www.shiurbank.org/shiur/d5435dd2-c67a-4dac-854a-46715a467095?v=16",
+    "whole": true
+  },
+  {
+    "category": "מדות טובות",
+    "title": "א גרויסע בעל מידות טובות וואס וויל הרגענען תלמידי חכמים - די הייליגע תנא רבי עקיבא",
+    "speaker": "הרב שלום אהרן עהרענפעלד",
+    "description": "א שמועס איבער רבי עקיבא און מידות טובות.",
+    "start": 0,
+    "end": 673,
+    "duration": 673,
+    "audio": "https://www.shiurbank.org/feeds/audio/a19969f3-01d2-493e-99e1-f10a92f26729.mp3",
+    "source": "https://www.shiurbank.org/shiur/a19969f3-01d2-493e-99e1-f10a92f26729?v=16",
+    "whole": true
+  },
+  {
+    "category": "שמירת עיניים",
+    "title": "זיין שמירת עיניים האט באשאפן א נייער הארץ",
+    "speaker": "הרב יעקב יוסף בוקסבוים",
+    "description": "א מעשה און חיזוק איבער שמירת עיניים.",
+    "start": 0,
+    "end": 467,
+    "duration": 467,
+    "audio": "https://www.shiurbank.org/feeds/audio/1a644e01-238a-5a3d-a016-e24edf61aec9.mp3",
+    "source": "https://www.shiurbank.org/shiur/1a644e01-238a-5a3d-a016-e24edf61aec9?v=16",
+    "whole": true
+  },
+  {
+    "category": "עבודת ה׳",
+    "title": "יתגבר כארי לעבודת הסדר",
+    "speaker": "הרב יעקב יוסף בוקסבוים",
+    "description": "א שמועס וועגן עבודת הסדר און עבודת הבורא.",
+    "start": 0,
+    "end": 723,
+    "duration": 723,
+    "audio": "https://www.shiurbank.org/feeds/audio/15eb89c7-847a-58f9-909c-acadc5bc3566.mp3",
+    "source": "https://www.shiurbank.org/shiur/15eb89c7-847a-58f9-909c-acadc5bc3566?v=16",
+    "whole": true
+  },
+  {
+    "category": "חינוך",
+    "title": "וויאזוי קען איך באאיינפלוסן מיין קינד צו מאכן ברכות",
+    "speaker": "הרב יעקב יוסף בוקסבוים",
+    "description": "א שמועס וועגן באאיינפלוסן א קינד צו מאכן ברכות.",
+    "start": 0,
+    "end": 731,
+    "duration": 731,
+    "audio": "https://www.shiurbank.org/feeds/audio/642e28ab-a202-527f-86bd-e2886b1eec98.mp3",
+    "source": "https://www.shiurbank.org/shiur/642e28ab-a202-527f-86bd-e2886b1eec98?v=16",
+    "whole": true
+  },
+  {
+    "category": "שלום בית",
+    "title": "מיין ווייב ענדיגט נישט קיין שום זאך",
+    "speaker": "הרב שמעון גרין",
+    "description": "דער רב ענטפערט א פראגע וועגן אויפגאבן אין שטוב, אנערקענונג און מיטטיילן וואס מען דארף.",
+    "start": 241,
+    "end": 1041,
+    "duration": 1042,
+    "audio": "https://proxier.torahanytime.com/aHR0cHM6Ly90YS1sZWN0dXJlcy5zMy51cy1lYXN0LTAwNS5iYWNrYmxhemViMi5jb20vbXAzLzQ2MTg3MS80NjE4NzEtdGh4NTcxLm1wMw/2305a347d473f8c626c0322660eb25f956138659a7ba34b86d25a5259686a005.mp3",
+    "source": "https://rabbigruen.com/shiurim/sh_ta461871"
+  }
+]);
 
 function localDay(){const d=new Date();return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')}
 const dailyReleases={'2026-11-29':0,'2026-11-30':5,'2026-12-01':6,'2026-12-02':7,'2026-12-03':4};let today=localDay();
